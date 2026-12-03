@@ -1,4 +1,4 @@
-FROM node:24.15.0-trixie-slim AS builder
+FROM node:26.14.0-trixie-slim AS builder
 
 WORKDIR /app
 
@@ -18,7 +18,7 @@ COPY ./package*.json ./
 RUN npm ci --omit=dev
 
 
-FROM node:24.15.0-trixie-slim AS runtime
+FROM node:26.14.0-trixie-slim AS runtime
 
 WORKDIR /app
 
